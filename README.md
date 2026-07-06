@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋 I'm Mbalenhle Nkosi
 
-<!--
-**MbaliEmmanuelle/MbaliEmmanuelle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-Year Computer Science student at the University of the People.
 
-Here are some ideas to get you started:
+💻 Full Stack Development Certificate (FNB App Academy)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Python | JavaScript | HTML | CSS | TypeScript
+
+🚀 Passionate about building software that solves real-world problems.
+
+🇯🇵 Aspiring Software Engineer interested in contributing to innovative engineering teams in Japan.
+
+## Featured Projects
+
+- 🌐 Business Website
+- 📒 Contact Book Application
+- 🛒 Python Shopping Cart
+- 🧮 JavaScript Calculator
+
+## Currently Learning
+
+- Full Stack Engineering
+- Cloud Computing
+- DevOps
+- Python
+- React
