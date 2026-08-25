@@ -1,26 +1,32 @@
-# Hi 👋 I'm Mbalenhle Nkosi
+# Hi, I'm Mbali 👋
 
-🎓 Third-Year Computer Science student at the University of the People.
+I'm a Computer Science student and aspiring Front-End Web Developer focused on building responsive, user-friendly websites and web applications.
 
-💻 Full Stack Development Certificate (FNB App Academy)
+## 💻 What I'm Working With
 
-🐍 Python | JavaScript | HTML | CSS | TypeScript
-
-🚀 Passionate about building software that solves real-world problems.
-
-🇯🇵 Aspiring Software Engineer interested in contributing to innovative engineering teams in Japan.
-
-## Featured Projects
-
-- 🌐 Business Website
-- 📒 Contact Book Application
-- 🛒 Python Shopping Cart
-- 🧮 JavaScript Calculator
-
-## Currently Learning
-
-- Full Stack Engineering
-- Cloud Computing
-- DevOps
+- HTML
+- CSS
+- JavaScript
+- WordPress
 - Python
-- React
+- Java
+
+## 🌱 Currently Learning
+
+I'm currently strengthening my skills in front-end development, responsive web design, JavaScript, APIs, and modern web development frameworks.
+
+## 🚀 Featured Projects
+
+- JavaScript To-Do List
+- Temperature Converter
+- Responsive Contact Form
+- Travel Blog Website
+- HENNGE Backend Coding Challenge
+
+## 🎯 Current Goal
+
+I'm building practical web-development projects and expanding my portfolio as I prepare to take on freelance website development projects.
+
+## 📫 Connect With Me
+
+- Upwork: Coming soon
